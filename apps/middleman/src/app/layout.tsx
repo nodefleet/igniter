@@ -18,6 +18,12 @@ import RegisterPlugins from '@igniter/ui/components/RegisterChartjsPlugins';
 import NotificationBellFeed from "@/app/components/NotificationBellFeed";
 import QuickDetailProvider from "@/app/detail/QuickDetailProviderBridge";
 import { ThemeToggle } from "@igniter/ui/theme-toggle";
+import type { Metadata } from "next";
+
+// Nodefleet branding: favicon served from public/ (an app/icon.svg conflicts with the SVG loader).
+export const metadata: Metadata = {
+  icons: { icon: "/nodefleet-icon.svg", apple: "/nodefleet-icon.svg" },
+};
 
 
 export default function RootLayout({
