@@ -21,7 +21,7 @@ export function PocketBrandLogo({ href = "/" }: Readonly<PocketBrandLogoProps>) 
 
   return (
     <Link href={href} className="h-[26px] flex items-center">
-      <Logo className="h-[26px]" alt="Pocket Network" />
+      <Logo className="h-[26px]" alt="Nodefleet" />
     </Link>
   );
 }

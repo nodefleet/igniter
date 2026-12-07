@@ -119,8 +119,8 @@ html:has([data-landing]) .landing-wrapper {
   gap: 6px;
   padding: 5px 14px;
   border-radius: var(--radius-full);
-  background: rgba(2, 90, 242, 0.1);
-  border: 1px solid rgba(2, 90, 242, 0.2);
+  background: rgba(153, 223, 175, 0.1);
+  border: 1px solid rgba(153, 223, 175, 0.2);
   color: var(--pnf-blue-light);
   font-size: 0.78rem;
   font-weight: 500;
@@ -213,9 +213,9 @@ html:has([data-landing]) .landing-wrapper {
 
 .hero-btn-primary {
   background: var(--pnf-blue);
-  color: #ffffff;
+  color: #12111d;
   border-color: var(--pnf-blue);
-  box-shadow: 0 4px 20px rgba(2, 90, 242, 0.3);
+  box-shadow: 0 4px 20px rgba(153, 223, 175, 0.3);
 }
 .hero-btn-primary:hover {
   background: var(--pnf-blue-hover);
@@ -269,7 +269,7 @@ html:has([data-landing]) .landing-wrapper {
 }
 
 .feature-card:hover {
-  border-color: rgba(2, 90, 242, 0.3);
+  border-color: rgba(153, 223, 175, 0.3);
   transform: translateY(-2px);
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
 }
@@ -286,7 +286,7 @@ html:has([data-landing]) .landing-wrapper {
   font-size: 1.1rem;
 }
 
-.feature-icon.blue { background: rgba(2, 90, 242, 0.12); color: var(--pnf-blue-light); }
+.feature-icon.blue { background: rgba(153, 223, 175, 0.12); color: var(--pnf-blue-light); }
 .feature-icon.gold { background: rgba(255, 197, 71, 0.12); color: var(--pnf-gold); }
 .feature-icon.mint { background: rgba(72, 229, 194, 0.12); color: var(--pnf-mint); }
 
@@ -353,8 +353,8 @@ html:has([data-landing]) .landing-wrapper {
   font-size: 0.72rem;
   font-weight: 600;
   color: var(--pnf-blue-light);
-  background: rgba(2, 90, 242, 0.1);
-  border: 1px solid rgba(2, 90, 242, 0.2);
+  background: rgba(153, 223, 175, 0.1);
+  border: 1px solid rgba(153, 223, 175, 0.2);
   border-radius: var(--radius-full);
   width: 28px; height: 28px;
   display: flex;
@@ -450,7 +450,7 @@ html:has([data-landing]) .landing-wrapper {
 
 .link-chip:hover {
   border-color: var(--pnf-blue);
-  background: rgba(2, 90, 242, 0.08);
+  background: rgba(153, 223, 175, 0.08);
   color: var(--pnf-blue-light);
 }
 
@@ -537,7 +537,7 @@ html:has([data-landing]) .landing-wrapper {
 }
 
 .builder-card:hover {
-  border-color: rgba(2, 90, 242, 0.25);
+  border-color: rgba(153, 223, 175, 0.25);
   transform: translateY(-1px);
 }
 

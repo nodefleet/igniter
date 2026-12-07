@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import LandingPage from './components/LandingPage'
 
 export const metadata: Metadata = {
-  title: 'Igniter - Pocket Network Supplier Staking',
-  description: 'Non-custodial staking for $POKT — stake across multiple providers without giving up custody of your tokens.',
+  title: 'Nodefleet Staking - Non-custodial POKT staking',
+  description: 'Non-custodial $POKT staking with Nodefleet: your wallet stays the owner of your suppliers, Nodefleet runs the infrastructure.',
 }
 
 export default function Landing() {

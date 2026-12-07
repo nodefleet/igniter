@@ -9,9 +9,10 @@
 
 :root {
   /* Brand palette (constant) */
-  --pnf-blue: #025af2;
-  --pnf-blue-hover: #0248c7;
-  --pnf-blue-light: #2d7aff;
+  /* Nodefleet branding (nodefleet.net): green #99DFAF replaces the PNF blue */
+  --pnf-blue: #99dfaf;
+  --pnf-blue-hover: #6fcb8e;
+  --pnf-blue-light: #b7e8c8;
   --pnf-gold: #ffc547;
   --pnf-gold-dim: #c89b2f;
   --pnf-dark: #171c1f;
@@ -43,7 +44,7 @@
   --text-inverse: #171c1f;
   --accent: var(--pnf-blue);
   --accent-hover: var(--pnf-blue-hover);
-  --accent-text: #ffffff;
+  --accent-text: #12111d;
   --success: var(--pnf-mint);
   --success-bg: rgba(72, 229, 194, 0.1);
   --warning: var(--pnf-gold);
@@ -81,7 +82,7 @@
   --text-inverse: #171c1f;
   --accent: var(--pnf-blue);
   --accent-hover: var(--pnf-blue-hover);
-  --accent-text: #ffffff;
+  --accent-text: #12111d;
   --success: var(--pnf-mint);
   --success-bg: rgba(72, 229, 194, 0.1);
   --warning: var(--pnf-gold);
@@ -117,8 +118,8 @@
   --text-secondary: #5a6a7e;
   --text-tertiary: #6b7a8e;
   --text-inverse: #ffffff;
-  --accent: var(--pnf-blue);
-  --accent-hover: var(--pnf-blue-hover);
+  --accent: #2f8f57;
+  --accent-hover: #26754a;
   --accent-text: #ffffff;
   --success: #087a54;
   --success-bg: rgba(13, 171, 118, 0.08);

@@ -1,6 +1,7 @@
-export { default as PocketLogoWhite } from "./logo/pocket-logo-white.svg";
-export { default as PocketLogoBlack } from "./logo/pocket-logo-black.svg";
-export { default as PocketLogo } from "./logo/pocket-logo-white.svg";
+// Nodefleet branding: the "Pocket" logo exports render the Nodefleet logo (light = for dark backgrounds).
+export { default as PocketLogoWhite } from "./logo/nodefleet-logo-light.svg";
+export { default as PocketLogoBlack } from "./logo/nodefleet-logo-dark.svg";
+export { default as PocketLogo } from "./logo/nodefleet-logo-light.svg";
 export { default as SootheLogo } from "./logo/soothe_logo_dark.svg";
 export { default as PlaceholderLogo } from "./logo/placeholder_logo.svg";
 export { default as ChangeDownIcon } from "./icons/dark/change_down.svg";

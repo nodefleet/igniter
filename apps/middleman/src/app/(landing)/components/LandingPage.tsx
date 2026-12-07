@@ -155,7 +155,7 @@ export default function LandingPage() {
         <section className="landing-hero">
           <div className="hero-badge">
             <span className="pulse" />
-            Powered by Pocket Network
+            Nodefleet · Powered by Pocket Network
           </div>
 
           <h1>
@@ -165,8 +165,8 @@ export default function LandingPage() {
           </h1>
 
           <p className="hero-sub">
-            Stake across multiple providers without giving up custody of your
-            tokens. Igniter handles the infrastructure so you keep full control.
+            Stake with Nodefleet without giving up custody of your tokens. Your
+            wallet stays the owner of your suppliers; Nodefleet runs the infrastructure.
           </p>
 
           {sessionExpired && (
@@ -447,7 +447,7 @@ export default function LandingPage() {
           <div className="footer-left">
             <FooterLogo />
             <span className="footer-copyright">
-              © 2026 Pocket Network Foundation
+              © 2026 Nodefleet · built on Igniter by the Pocket Network Foundation
             </span>
           </div>
           <div className="footer-links">
